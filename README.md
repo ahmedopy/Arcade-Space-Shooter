@@ -69,3 +69,10 @@ Arcade Space Shooter is a **3D space combat arcade game** featuring dynamic aste
 | **Environment** | Debris fields, solar flares, gravity distortions |
 | **Missions** | Destroy objectives, survival challenges |
 
+## 🛠️ Tech Stack
+
+- **Graphics API:** OpenGL
+- **Tools:** GLUT 
+
+
+
